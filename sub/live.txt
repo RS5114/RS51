@@ -26,9 +26,11 @@ CCTV17农业农村,http://74.91.26.218:82/live/cctv17hd.m3u8
 深圳卫视,http://74.91.26.218:82/live/szwshd.m3u8
 重庆卫视,http://74.91.26.218:82/live/cqwshd.m3u8
 
+成龙,http://74.91.26.218:82/live/vlcl.m3u8
 周润发,http://74.91.26.218:82/live/vlzrf.m3u8
 周星驰,http://74.91.26.218:82/live/vlzxc.m3u8
 刘德华,http://74.91.26.218:82/live/vlldh.m3u8
+林正英,http://74.91.26.218:82/live/vllzy.m3u8
 
 广东体育,http://74.91.26.218:82/live/gdty.m3u8
 广东新闻,http://74.91.26.218:82/live/gdxw.m3u8
