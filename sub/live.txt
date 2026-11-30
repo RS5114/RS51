@@ -100,7 +100,7 @@ CGTN纪录,http://183.223.157.33:9901/tsfile/live/0017_1.m3u8?key=txiptv&playliv
 浙江卫视,http://183.223.157.33:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 海南卫视,http://183.223.157.33:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 
-
+📺IPTV节目-3👉,#genre#
 四川峨眉电影,http://183.223.157.33:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 四川经济,http://183.223.157.33:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 四川文旅体育,http://183.223.157.33:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -137,7 +137,7 @@ CGTN纪录,http://183.223.157.33:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=
 浙江卫视,http://183.223.157.33:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 海南卫视,http://183.223.157.33:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 
-📺IPTV节目-3👉,#genre#
+📺IPTV节目-4👉,#genre#
 CHC动作电影,http://192.151.150.154/live/chcdz.m3u8
 CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
 CHC影迷电影,http://192.151.150.154/live/chchd.m3u8
@@ -218,7 +218,7 @@ CCTV17农业农村,http://192.151.150.154/live/cctv17hd.m3u8
 中央新影发现之旅,http://192.151.150.154/live/fxzl.m3u8
 中央新影老故事,http://192.151.150.154/live/lgs.m3u8
 
-📺IPTV节目-4👉,#genre#
+📺IPTV节目-5👉,#genre#
 华数影视,http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
 BesTV影视,http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
 
