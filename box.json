@@ -15,7 +15,6 @@
 ],
 
 "sites":[
-{"key":"豆瓣","name":"🐼┃网络收集请勿演示贩卖┃","type":3,"api":"csp_Douban","searchable":0},
 {"key":"豆瓣","name":"🐼┃豆瓣┃搜索","type":3,"api":"csp_Douban","searchable":0},
 
 {"key":"潮流","name":"🏜┃潮流┃APP","type":3,"api":"csp_AppRJ","ext":"http://v.rbotv.cn"},
