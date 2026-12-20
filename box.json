@@ -13,10 +13,6 @@
 ],
 
 "sites":[
-{"key":"豆瓣2","name":"📢如果失效等候更新或者在线更新本地包防失效","type":3,"api":"csp_Douban","searchable":0},
-{"key":"豆瓣1","name":"📢❤1219更新❤","type":3,"api":"csp_Douban","searchable": 0},
-
-  
 {"key":"豆瓣","name":"🐼┃豆瓣┃搜索","type":3,"api":"csp_Douban","searchable":0},
 
 {"key":"潮流","name":"🏜┃潮流┃APP","type":3,"api":"csp_AppRJ","ext":"http://v.rbotv.cn"},
