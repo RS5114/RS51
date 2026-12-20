@@ -1,3 +1,4 @@
+https://v4.gh-proxy.org/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar
 PG线路：https://www.252035.xyz/p/jsm.json
 https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json
 多仓：https://www.iyouhun.com/tv/dc   # 游魂多仓
