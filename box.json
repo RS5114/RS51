@@ -14,6 +14,7 @@
 
 "sites":[
 {"key":"豆瓣","name":"🐼┃豆瓣┃搜索","type":3,"api":"csp_Douban","searchable":0},
+{"key":"douban","name":"🐼┃豆瓣[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/douban.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 
 {"key":"潮流","name":"🏜┃潮流┃APP","type":3,"api":"csp_AppRJ","ext":"http://v.rbotv.cn"},
 {"key":"一起","name":"👀┃一起┃APP","type":3,"api":"csp_AppYQK","searchable":1,"quickSearch":1,"filterable":0},
