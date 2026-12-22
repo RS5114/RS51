@@ -13,6 +13,8 @@
 {"key":"XMVideo","name":"熊猫视频","type":3,"api":"csp_XMVideo","searchable":1,"filterable":1,"jar":"./sub/182.jar;md5;4b13c299ed9dfca65bc775507a7d0118"},
 {"key":"apiyutu","name":"【9kg】玉兔资源","type":0,"api":"http://apiyutu.com/api.php/provide/vod/at/xml","searchable":1,"quickSearch":0,"filterable":1},
 
+{"key":"redtube","name":"redtube[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/js/ss/redtube.py"},
+{"key":"rolizxwnoble","name":"rolizxwnoble[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/js/ss/rolizxwnoble.py"},
 {"key":"yeguo","name":"野果短剧[zwzc]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/zwzc/27/main/py/yeguo.py"},
 {"key":"HuangDou","name":"黄果短剧[zwzc]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/zwzc/27/main/py/HuangDou.py"},
 
