@@ -42,6 +42,7 @@
 
 {"key":"央视","name":"🥇央视丨影视","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/央视.py"},
 {"key":"剧踪","name":"🥇剧踪丨影视","type":3,"api":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/juzong.py"},
+{"key":"GZYS","name":"🥇瓜子丨影视","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/ouhaibo1980/tvbox2/main/py/GZYS.py"},
 
 {"key":"荐片","name":"🎃荐片┃磁力","api":"csp_JianPian","type":3,"ext":{"site":["https://www.whhyn.com","https://www.zxfmj.com"]}},
 
