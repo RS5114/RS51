@@ -46,7 +46,6 @@
 {"key":"荐片","name":"🎃荐片┃磁力","api":"csp_JianPian","type":3,"ext":{"site":["https://www.whhyn.com","https://www.zxfmj.com"]}},
 
 {"key":"耐看","name":"耐看影视[PY]","type":3,"api":"https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py"},
-{"key":"七猫","name":"七猫短剧[PY]","type":3,"api":"https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py","searchable":1,"changeable":1,"quickSearch":1,"filterable":1},
 {"key":"山有木兮","name":"山有木兮[PY]","type":3,"api":"https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py"},
 
 {"key":"goldmedalpy","name":"金牌影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
@@ -59,10 +58,8 @@
 {"key":"yysub","name":"人人影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/yysub.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 
 {"key":"dsystvpy","name":"袋鼠影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/dsystv.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
-{"key":"hongguopy","name":"红果短剧py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/hongguo.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"juzongpy","name":"剧踪影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/juzong.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"qiyoudypy","name":"奇优电影py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/qiyoudy.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
-{"key":"河马短剧py","name":"河马短剧py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/河马短剧.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 
 {"key":"TVB云播py","name":"TVB云播py[qist]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/py/TVB云播.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
 {"key":"华谊影视py","name":"华谊影视py[qist]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/py/华谊影视.py","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
