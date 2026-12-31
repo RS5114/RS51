@@ -3,7 +3,7 @@
 "adblock":{"gjc":[".lz",".ff",".mstop",".bfz"],"jxurl":"http://jx.84jia.com/fflzm3u8ts.php?url="},
 "wallpaper": "https://动态壁纸.饭.eu.org/",
 "lives":[
-{"name":"【CNB__自制】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/RS5114/RS51/main/sub/live.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0},
+{"name":"【CNB__自制】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/RS5114/RS51/main/sub/live.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 {"name":"【全国_组播①】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/zubo.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 {"name":"【全国_组播②】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/zubo_all.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 {"name":"【组播_四川电信】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/组播_四川电信.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
@@ -24,6 +24,7 @@
 {"name":"【组播_安徽电信】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/组播_安徽电信.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 {"name":"【组播_湖南电信】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/组播_湖南电信.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 {"name":"【组播_海南电信】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/组播_海南电信.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
+{"name":"【组播_陕西电信】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/main/组播_陕西电信.txt","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 {"name":"【Free-TV】","type":0,"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8","playerType":2,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"}
 
 ],
