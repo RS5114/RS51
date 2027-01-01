@@ -100,7 +100,7 @@
 {"key":"本地","name":"🌸本地｜视频","type":3,"api":"csp_LocalFile"},
 {"key":"商店","name":"🏬应用商店","type":3,"api":"csp_Market","searchable":0,"changeable":0,"ext":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/RS5114/RS51/main/sub/market.json"},
 
-{"key":"push_agent","name":"🛒推送","type":3,"api":"csp_PushAgent","searchable":0,"quickSearch":0,"filterable":0}
+{"key":"push_agent","name":"🛒推送","type":3,"api":"csp_PushAgent","searchable":0,"quickSearch":0,"filterable":0,"jar":"./sub/FM261227.png;md5;2e31d0d5a96f6af940d1e9f6d926b16"}
 ],
 
 "parses":[],
