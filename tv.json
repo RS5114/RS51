@@ -77,6 +77,25 @@
 {"key":"白天鹅","name":"🦆┃天鹅┃APP","type":3,"api":"csp_AppTe"},
 {"key":"csp_SaoHuo","name":"🔥┃火火┃影视","type":3,"api":"csp_SaoHuo","playerType":2,"ext":"https://shdy5.us"},
 
+
+{"key":"goldmedalpy","name":"金牌影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"aiguapy","name":"爱瓜TVpy[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/aigua.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"bubuzhuijupy","name":"布布追剧py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/bubuzhuiju.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"fqdmpy","name":"番茄动漫py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/fqdm.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"goldmedal.py","name":"国外剧[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"saohuopy","name":"骚火电影py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/saohuo.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"wbbbpy","name":"歪比巴卜py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/wbbb.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"yysub","name":"人人影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/yysub.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+
+{"key":"dsystvpy","name":"袋鼠影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/dsystv.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"juzongpy","name":"剧踪影视py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/juzong.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"qiyoudypy","name":"奇优电影py[cluntop]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/cluntop/tvbox/main/py/qiyoudy.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+
+{"key":"TVB云播py","name":"TVB云播py[qist]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/py/TVB云播.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+{"key":"华谊影视py","name":"华谊影视py[qist]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/py/华谊影视.py","searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
+{"key":"闪雷py","name":"闪雷影视py[qist]","type":3,"api":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/py/闪雷.py","searchable":1,"quickSearch":1,"filterable":0,"changeable":1},
+
+
 {"key":"360zy.com","name":"🌼360┃资源🌼","type":1,"api":"https://360zy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"apibdzy.com","name":"🌼百度┃资源🌼","type":1,"api":"https://api.apibdzy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
 {"key":"ffzy.tv","name":"🌼非凡┃资源🌼","type":1,"api":"http://ffzy.tv/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playerType":2},
