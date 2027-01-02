@@ -13,6 +13,7 @@
 {"url":"https://clun.top/box.json","name":"👇clun👇"},
 {"url":"https://9280.kstore.vip/aiwex.json","name":"👇王二小vip👇"},
 {"url":"https://9280.kstore.space/aiwex.json","name":"👇王二小space👇"},
-{"url":"https://9877.kstore.space/sun.json","name":"👇潇洒👇"},    
+{"url":"https://9877.kstore.space/sun.json","name":"👇潇洒👇"},
+{"url":"https://v4.gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json","name":"👇牛虎👇"},
 {"url":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/tvbox/cache/888.html","name":"👇收集网络线路👇"}
 ]}
